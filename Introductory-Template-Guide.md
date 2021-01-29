@@ -90,6 +90,8 @@ After datasets (if any), you can directly put key values. This is particularly u
 
 `<ti "/path/to/template" mykey="myvalue"/>`
 
+These keys overwrite any in the datasets (subject to change).
+
 ## File Paths
 
 File paths are used within template-inputs to point to note files that you have created. 
