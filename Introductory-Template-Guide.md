@@ -49,7 +49,7 @@ The contents of the template note has been inserted into the text; but the `<di 
 
 Another way to do it useful in more simple cases would be:
 
-<ti "/folder/profiletemplate" name="Mia" age="22" />
+`<ti "/folder/profiletemplate" name="Mia" age="22" />`
 
 ## Syntax In Detail
 
