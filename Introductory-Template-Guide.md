@@ -84,6 +84,12 @@ You can also not include any dataset at all:
 
 In this case, any data-inputs will take default values.
 
+After datasets (if any), you can directly put key values. This is particularly useful for simple templates with only one or two values.
+
+`<ti "/path/to/template" "/path/to/dataset1" mykey="myvalue" "my key with spaces"="myvalue2" />`
+
+`<ti "/path/to/template" mykey="myvalue"/>`
+
 ## File Paths
 
 File paths are used within template-inputs to point to note files that you have created. 
