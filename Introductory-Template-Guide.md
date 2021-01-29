@@ -47,6 +47,10 @@ Age: 22
 
 The contents of the template note has been inserted into the text; but the `<di ... />` have been replaced by the dataset values with matching keys.
 
+Another way to do it useful in more simple cases would be:
+
+<ti "/folder/profiletemplate" name="Mia" age="22" />
+
 ## Syntax In Detail
 
 ### Data Items
